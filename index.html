@@ -1,35 +1,32 @@
 <!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>YoelCode — Smart TV Tools | Sitio oficial</title>
-<meta name="description" content="Sitio oficial de YoelCode: documentación, demostraciones, compatibilidad, capturas y releases de Console TVFix Pro v3 y MstarTool 3.">
-<meta name="author" content="YoelCode">
-<meta name="application-name" content="YoelCode">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#06101c">
-
-<link rel="canonical" href="https://yoelcode-ui.github.io/YoelCode/">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="YoelCode">
-<meta property="og:url" content="https://yoelcode-ui.github.io/YoelCode/">
-<meta property="og:title" content="YoelCode — Smart TV Tools">
-<meta property="og:description" content="Console TVFix Pro v3 y MstarTool 3: diagnóstico serial, herramientas MSTAR, eMMC, firmware, recovery y más.">
-<meta property="og:image" content="https://yoelcode-ui.github.io/YoelCode/images/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="YoelCode — Smart TV Tools">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="YoelCode — Smart TV Tools">
-<meta name="twitter:description" content="Documentación, demos, capturas, compatibilidad y releases oficiales de YoelCode.">
-<meta name="twitter:image" content="https://yoelcode-ui.github.io/YoelCode/images/og-cover.png">
-<meta name="twitter:image:alt" content="YoelCode — Smart TV Tools">
-
+<meta content="Sitio oficial de YoelCode: documentación, demostraciones, compatibilidad, capturas y releases de Console TVFix Pro v3 y MstarTool 3." name="description"/>
+<meta content="YoelCode" name="author"/>
+<meta content="YoelCode" name="application-name"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#06101c" name="theme-color"/>
+<link href="https://yoelcode-ui.github.io/YoelCode/" rel="canonical"/><link href="https://yoelcode-ui.github.io/YoelCode/" hreflang="es" rel="alternate"/><link href="https://yoelcode-ui.github.io/YoelCode/en/" hreflang="en" rel="alternate"/><link href="https://yoelcode-ui.github.io/YoelCode/" hreflang="x-default" rel="alternate"/>
+<link href="logo.svg" rel="icon" type="image/svg+xml"/>
+<meta content="website" property="og:type"/>
+<meta content="YoelCode" property="og:site_name"/>
+<meta content="https://yoelcode-ui.github.io/YoelCode/" property="og:url"/>
+<meta content="YoelCode — Smart TV Tools" property="og:title"/>
+<meta content="Console TVFix Pro v3 y MstarTool 3: diagnóstico serial, herramientas MSTAR, eMMC, firmware, recovery y más." property="og:description"/>
+<meta content="https://yoelcode-ui.github.io/YoelCode/images/og-cover.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="YoelCode — Smart TV Tools" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="YoelCode — Smart TV Tools" name="twitter:title"/>
+<meta content="Documentación, demos, capturas, compatibilidad y releases oficiales de YoelCode." name="twitter:description"/>
+<meta content="https://yoelcode-ui.github.io/YoelCode/images/og-cover.png" name="twitter:image"/>
+<meta content="YoelCode — Smart TV Tools" name="twitter:image:alt"/>
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -43,7 +40,6 @@
   ]
 }
 </script>
-
 <style>
 :root{
   --bg:#050a12;
@@ -1576,6 +1572,33 @@ h1 .grad{
     place-items:center;
   }
 
+  .mobilePanel.open{
+    display:flex;
+    position:fixed;
+    top:var(--nav);
+    left:0;
+    right:0;
+    z-index:99;
+    padding:11px;
+    background:rgba(4,10,18,.97);
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid var(--line);
+    flex-direction:column;
+    gap:2px;
+  }
+
+  .mobilePanel a{
+    padding:12px;
+    border-radius:9px;
+    color:var(--muted);
+    font-size:13px;
+  }
+
+  .mobilePanel a:hover{
+    background:rgba(255,255,255,.05);
+    color:#fff;
+  }
+
   .heroGrid{
     grid-template-columns:1fr;
   }
@@ -1689,32 +1712,6 @@ h1 .grad{
     margin-top:4px;
   }
 
-  .mobilePanel.open{
-    display:flex;
-    position:fixed;
-    top:var(--nav);
-    left:0;
-    right:0;
-    z-index:99;
-    padding:11px;
-    background:rgba(4,10,18,.97);
-    backdrop-filter:blur(16px);
-    border-bottom:1px solid var(--line);
-    flex-direction:column;
-    gap:2px;
-  }
-
-  .mobilePanel a{
-    padding:12px;
-    border-radius:9px;
-    color:var(--muted);
-    font-size:13px;
-  }
-
-  .mobilePanel a:hover{
-    background:rgba(255,255,255,.05);
-    color:#fff;
-  }
 
   .footTop{
     display:block;
@@ -1794,2127 +1791,801 @@ h1 .grad{
 }
 </style>
 </head>
-
 <body>
-
 <header class="header" id="header">
-  <div class="container nav">
-
-    <a class="brand" href="#inicio" aria-label="YoelCode">
-      <img
-        src="logo.svg"
-        alt="YoelCode — Professional Smart TV Tools"
-      >
-    </a>
-
-    <nav
-      class="navlinks"
-      id="navlinks"
-      aria-label="Navegación principal"
-    >
-      <a href="#inicio" data-i18n="nav.home">Inicio</a>
-      <a href="#productos" data-i18n="nav.products">Productos</a>
-      <a href="#videos" data-i18n="nav.videos">Vídeos</a>
-      <a href="#funciones" data-i18n="nav.features">Funciones</a>
-      <a href="#compatibilidad" data-i18n="nav.compat">Compatibilidad</a>
-      <a href="#galeria" data-i18n="nav.gallery">Galería</a>
-      <a href="#descargas" data-i18n="nav.downloads">Releases</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
-    </nav>
-
-    <div class="navend">
-
-      <select
-        class="lang"
-        id="lang"
-        aria-label="Idioma"
-      >
-        <option value="es">🇪🇸 ES</option>
-        <option value="en">🇺🇸 EN</option>
-      </select>
-
-      <a
-        class="btn primary"
-        href="#videos"
-        data-i18n="nav.cta"
-      >Ver demostraciones</a>
-
-      <button
-        class="burger"
-        id="burger"
-        aria-label="Abrir menú"
-        aria-expanded="false"
-        aria-controls="mobilePanel"
-        type="button"
-      >☰</button>
-
-    </div>
-  </div>
-</header>
-
-<div
-  class="mobilePanel"
-  id="mobilePanel"
->
-  <a href="#inicio" data-i18n="nav.home">Inicio</a>
-  <a href="#productos" data-i18n="nav.products">Productos</a>
-  <a href="#videos" data-i18n="nav.videos">Vídeos</a>
-  <a href="#funciones" data-i18n="nav.features">Funciones</a>
-  <a href="#compatibilidad" data-i18n="nav.compat">Compatibilidad</a>
-  <a href="#galeria" data-i18n="nav.gallery">Galería</a>
-  <a href="#descargas" data-i18n="nav.downloads">Releases</a>
-  <a href="#faq">FAQ</a>
-  <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+<div class="container nav">
+<a aria-label="YoelCode" class="brand" href="#inicio">
+<img alt="YoelCode — Professional Smart TV Tools" src="logo.svg"/>
+</a>
+<nav aria-label="Navegación principal" class="navlinks" id="navlinks">
+<a data-i18n="nav.home" href="#inicio">Inicio</a>
+<a data-i18n="nav.products" href="#productos">Productos</a>
+<a data-i18n="nav.videos" href="#videos">Vídeos</a>
+<a data-i18n="nav.features" href="#funciones">Funciones</a>
+<a data-i18n="nav.compat" href="#compatibilidad">Compatibilidad</a>
+<a data-i18n="nav.gallery" href="#galeria">Galería</a>
+<a data-i18n="nav.downloads" href="#descargas">Releases</a>
+<a href="#faq">FAQ</a>
+<a data-i18n="nav.contact" href="#contacto">Contacto</a>
+</nav>
+<div class="navend">
+<select aria-label="Idioma" class="lang" id="lang">
+<option selected="" value="es">🇪🇸 ES</option>
+<option value="en">🇺🇸 EN</option>
+</select>
+<a class="btn primary" data-i18n="nav.cta" href="#videos">Ver demostraciones</a>
+<button aria-controls="mobilePanel" aria-expanded="false" aria-label="Abrir menú" class="burger" id="burger" type="button">☰</button>
 </div>
-
+</div>
+</header>
+<div class="mobilePanel" id="mobilePanel">
+<a data-i18n="nav.home" href="#inicio">Inicio</a>
+<a data-i18n="nav.products" href="#productos">Productos</a>
+<a data-i18n="nav.videos" href="#videos">Vídeos</a>
+<a data-i18n="nav.features" href="#funciones">Funciones</a>
+<a data-i18n="nav.compat" href="#compatibilidad">Compatibilidad</a>
+<a data-i18n="nav.gallery" href="#galeria">Galería</a>
+<a data-i18n="nav.downloads" href="#descargas">Releases</a>
+<a href="#faq">FAQ</a>
+<a data-i18n="nav.contact" href="#contacto">Contacto</a>
+</div>
 <main>
-
 <!-- =========================================================
      HERO
 ========================================================= -->
-
 <section class="hero" id="inicio">
-
-  <div class="container heroGrid">
-
-    <div class="reveal">
-
-      <div class="eyebrow">
-        <i aria-hidden="true"></i>
-        <span data-i18n="hero.eyebrow">
-          Sitio oficial · Proyecto YoelCode · desde 2024
-        </span>
-      </div>
-
-      <h1 data-i18n="hero.title">
-        Herramientas
-        <span class="grad">profesionales</span>
-        para diagnóstico y reparación de Smart TVs
-      </h1>
-
-      <p class="heroLead" data-i18n="hero.lead">
-        Explora <strong>Console TVFix Pro v3</strong> y
-        <strong>MstarTool 3</strong>: un terminal serial flexible y una
-        suite especializada en MSTAR, con demostraciones reales,
-        documentación, compatibilidad y releases oficiales.
-      </p>
-
-      <div class="heroActions">
-
-        <a
-          class="btn primary"
-          href="#productos"
-          data-i18n="hero.products"
-        >Conocer los productos</a>
-
-        <a
-          class="btn ghost"
-          href="#videos"
-          data-i18n="hero.videos"
-        >Ver vídeos reales</a>
-
-      </div>
-
-      <div class="heroProducts">
-
-        <div class="heroProd">
-          <span class="heroProdIcon" aria-hidden="true">⌘</span>
-          <b>TVFix Pro v3</b>
-          <small>Terminal · UART · Recovery</small>
-        </div>
-
-        <span
-          class="heroProdPlus"
-          aria-hidden="true"
-        >+</span>
-
-        <div class="heroProd">
-          <span class="heroProdIcon" aria-hidden="true">◆</span>
-          <b>MstarTool 3</b>
-          <small>eMMC · Firmware · MSTAR</small>
-        </div>
-
-      </div>
-
-      <div class="trust">
-        <span>Windows x64</span>
-        <span>Android 9+</span>
-        <span>UART / USB / Bluetooth</span>
-        <span>MSTAR</span>
-      </div>
-
-    </div>
-
-    <div
-      class="heroVisual reveal"
-      data-delay="120"
-    >
-      <div class="heroStack">
-
-        <div
-          class="heroFrame heroFrame-back"
-          aria-hidden="true"
-        ></div>
-
-        <div
-          class="heroFrame heroFrame-mid"
-          aria-hidden="true"
-        >
-          <img
-            src="images/mstartool-3.png"
-            alt="MstarTool 3"
-          >
-        </div>
-
-        <div class="heroFrame heroFrame-front">
-          <img
-            src="images/console-tvfix-pro-3.png"
-            alt="Console TVFix Pro v3"
-            fetchpriority="high"
-          >
-        </div>
-
-      </div>
-
-      <div class="heroBadge">
-        <b data-i18n="hero.badge.title">Dos herramientas</b>
-        <small data-i18n="hero.badge.text">
-          Un flujo de trabajo técnico
-        </small>
-      </div>
-    </div>
-
-  </div>
-
+<div class="container heroGrid">
+<div class="reveal">
+<div class="eyebrow">
+<i aria-hidden="true"></i>
+<span data-i18n="hero.eyebrow">Sitio oficial · Proyecto YoelCode · desde 2024</span>
+</div>
+<h1 data-i18n="hero.title">Herramientas <span class="grad">profesionales</span> para diagnóstico y reparación de Smart TVs</h1>
+<p class="heroLead" data-i18n="hero.lead">Explora <strong>Console TVFix Pro v3</strong> y <strong>MstarTool 3</strong>: un terminal serial flexible y una suite especializada en MSTAR, con demostraciones reales, documentación, compatibilidad y releases oficiales.</p>
+<div class="heroActions">
+<a class="btn primary" data-i18n="hero.products" href="#productos">Conocer los productos</a>
+<a class="btn ghost" data-i18n="hero.videos" href="#videos">Ver vídeos reales</a>
+</div>
+<div class="heroProducts">
+<div class="heroProd">
+<span aria-hidden="true" class="heroProdIcon">⌘</span>
+<b>TVFix Pro v3</b>
+<small>Terminal · UART · Recovery</small>
+</div>
+<span aria-hidden="true" class="heroProdPlus">+</span>
+<div class="heroProd">
+<span aria-hidden="true" class="heroProdIcon">◆</span>
+<b>MstarTool 3</b>
+<small>eMMC · Firmware · MSTAR</small>
+</div>
+</div>
+<div class="trust">
+<span>Windows x64</span>
+<span>Android 9+</span>
+<span>UART / USB / Bluetooth</span>
+<span>MSTAR</span>
+</div>
+</div>
+<div class="heroVisual reveal" data-delay="120">
+<div class="heroStack">
+<div aria-hidden="true" class="heroFrame heroFrame-back"></div>
+<div aria-hidden="true" class="heroFrame heroFrame-mid">
+<img alt="MstarTool 3" src="images/mstartool-3.png"/>
+</div>
+<div class="heroFrame heroFrame-front">
+<img alt="Console TVFix Pro v3" fetchpriority="high" src="images/console-tvfix-pro-3.png"/>
+</div>
+</div>
+<div class="heroBadge">
+<b data-i18n="hero.badge.title">Dos herramientas</b>
+<small data-i18n="hero.badge.text">Un flujo de trabajo técnico</small>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      INTERNATIONAL
 ========================================================= -->
-
-<section
-  class="trust-bar reveal"
-  aria-label="Presencia internacional"
->
-
-  <div class="container">
-
-    <div class="head">
-
-      <div class="eyebrow">
-        <span data-i18n="trust.eyebrow">
-          Presencia internacional
-        </span>
-      </div>
-
-      <h2 data-i18n="trust.title">
-        Usuarios en 16 países · Desde 2024
-      </h2>
-
-    </div>
-
-    <div
-      class="flag-row"
-      aria-hidden="true"
-    >
-      <span title="México">🇲🇽</span>
-      <span title="India">🇮🇳</span>
-      <span title="Turquía">🇹🇷</span>
-      <span title="Argelia">🇩🇿</span>
-      <span title="Kazajistán">🇰🇿</span>
-      <span title="Venezuela">🇻🇪</span>
-      <span title="Ecuador">🇪🇨</span>
-      <span title="Perú">🇵🇪</span>
-      <span title="Uruguay">🇺🇾</span>
-      <span title="Argentina">🇦🇷</span>
-      <span title="Brasil">🇧🇷</span>
-      <span title="Rusia">🇷🇺</span>
-      <span title="Cuba">🇨🇺</span>
-      <span title="Nicaragua">🇳🇮</span>
-      <span title="Paraguay">🇵🇾</span>
-      <span title="Panamá">🇵🇦</span>
-    </div>
-
-    <span class="sr-only">
+<section aria-label="Presencia internacional" class="trust-bar reveal">
+<div class="container">
+<div class="head">
+<div class="eyebrow">
+<span data-i18n="trust.eyebrow">Presencia internacional</span>
+</div>
+<h2 data-i18n="trust.title">Usuarios en 16 países · Desde 2024</h2>
+</div>
+<div aria-hidden="true" class="flag-row">
+<span title="México">🇲🇽</span>
+<span title="India">🇮🇳</span>
+<span title="Turquía">🇹🇷</span>
+<span title="Argelia">🇩🇿</span>
+<span title="Kazajistán">🇰🇿</span>
+<span title="Venezuela">🇻🇪</span>
+<span title="Ecuador">🇪🇨</span>
+<span title="Perú">🇵🇪</span>
+<span title="Uruguay">🇺🇾</span>
+<span title="Argentina">🇦🇷</span>
+<span title="Brasil">🇧🇷</span>
+<span title="Rusia">🇷🇺</span>
+<span title="Cuba">🇨🇺</span>
+<span title="Nicaragua">🇳🇮</span>
+<span title="Paraguay">🇵🇾</span>
+<span title="Panamá">🇵🇦</span>
+</div>
+<span class="sr-only">
       México, India, Turquía, Argelia, Kazajistán, Venezuela,
       Ecuador, Perú, Uruguay, Argentina, Brasil, Rusia, Cuba,
       Nicaragua, Paraguay y Panamá.
     </span>
-
-  </div>
-
+</div>
 </section>
-
 <!-- =========================================================
      STATS
 ========================================================= -->
-
 <section class="section" id="datos">
-
-  <div class="container">
-
-    <div class="stats">
-
-      <div class="stat reveal">
-        <b>140+</b>
-        <span data-i18n="stats.commands">
-          comandos y rutinas actualmente recopilados
-        </span>
-      </div>
-
-      <div class="stat reveal">
-        <b>2</b>
-        <span data-i18n="stats.tools">
-          herramientas especializadas
-        </span>
-      </div>
-
-      <div class="stat reveal">
-        <b>16</b>
-        <span data-i18n="stats.countries">
-          países con usuarios
-        </span>
-      </div>
-
-      <div class="stat reveal">
-        <b>2024</b>
-        <span data-i18n="stats.year">
-          inicio del proyecto
-        </span>
-      </div>
-
-    </div>
-
-  </div>
-
+<div class="container">
+<div class="stats">
+<div class="stat reveal">
+<b>140+</b>
+<span data-i18n="stats.commands">comandos y rutinas actualmente recopilados</span>
+</div>
+<div class="stat reveal">
+<b>2</b>
+<span data-i18n="stats.tools">herramientas especializadas</span>
+</div>
+<div class="stat reveal">
+<b>16</b>
+<span data-i18n="stats.countries">países con usuarios</span>
+</div>
+<div class="stat reveal">
+<b>2024</b>
+<span data-i18n="stats.year">inicio del proyecto</span>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      PRODUCTS
 ========================================================= -->
-
 <section class="section alt" id="productos">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         01 ·
         <span data-i18n="nav.products">Productos</span>
-      </div>
-
-      <h2 data-i18n="products.title">
-        Dos herramientas. Dos flujos de trabajo.
-      </h2>
-
-      <p data-i18n="products.lead">
-        Console TVFix Pro se centra en comunicación y diagnóstico serial.
-        MstarTool se centra en análisis, procesamiento, edición y
-        recuperación de firmware MSTAR.
-      </p>
-
-    </div>
-
-    <div class="products">
-
-      <article class="product reveal">
-
-        <div class="productMedia">
-          <img
-            src="images/console-tvfix-pro-3.png"
-            alt="Interfaz de Console TVFix Pro v3"
-            loading="lazy"
-          >
-        </div>
-
-        <div class="productBody">
-
-          <span class="tag">CONSOLE TVFIX PRO v3</span>
-
-          <h3 data-i18n="products.tvfix.title">
-            Diagnóstico serial flexible
-          </h3>
-
-          <p data-i18n="products.tvfix.text">
-            Terminal avanzado con soporte VT420/xterm,
-            telemetría TX/RX, búsqueda, macros, comandos personalizados,
-            recovery y conectividad Windows/Android.
-          </p>
-
-          <div class="chips">
-            <span class="chip">UART / COM</span>
-            <span class="chip">USB OTG</span>
-            <span class="chip">Bluetooth</span>
-            <span class="chip">VT420</span>
-            <span class="chip">Macros</span>
-            <span class="chip">Recovery</span>
-            <span
-              class="chip"
-              data-i18n="chips.custom"
-            >Custom commands</span>
-          </div>
-
-        </div>
-
-      </article>
-
-      <article
-        class="product reveal"
-        data-delay="80"
-      >
-
-        <div class="productMedia">
-          <img
-            src="images/mstartool-3.png"
-            alt="Interfaz de MstarTool 3"
-            loading="lazy"
-          >
-        </div>
-
-        <div class="productBody">
-
-          <span class="tag">MSTARTOOL 3</span>
-
-          <h3 data-i18n="products.mstar.title">
-            Procesamiento de firmware MSTAR
-          </h3>
-
-          <p data-i18n="products.mstar.text">
-            Suite especializada para eMMC, particiones, dumps, EXT4,
-            mmc dd, detección de unidades, logo, panel/mirror y archivos
-            de control remoto.
-          </p>
-
-          <div class="chips">
-            <span class="chip">eMMC</span>
-            <span class="chip">mmc dd</span>
-            <span class="chip">EXT4</span>
-            <span
-              class="chip"
-              data-i18n="chips.partitions"
-            >Partitions</span>
-            <span class="chip">Logo</span>
-            <span
-              class="chip"
-              data-i18n="chips.panelMirror"
-            >Panel / Mirror</span>
-            <span
-              class="chip"
-              data-i18n="chips.remote"
-            >Remote</span>
-          </div>
-
-        </div>
-
-      </article>
-
-    </div>
-
-  </div>
-
+</div>
+<h2 data-i18n="products.title">Dos herramientas. Dos flujos de trabajo.</h2>
+<p data-i18n="products.lead">Console TVFix Pro se centra en comunicación y diagnóstico serial. MstarTool se centra en análisis, procesamiento, edición y recuperación de firmware MSTAR.</p>
+</div>
+<div class="products">
+<article class="product reveal">
+<div class="productMedia">
+<img alt="Interfaz de Console TVFix Pro v3" loading="lazy" src="images/console-tvfix-pro-3.png"/>
+</div>
+<div class="productBody">
+<span class="tag">CONSOLE TVFIX PRO v3</span>
+<h3 data-i18n="products.tvfix.title">Diagnóstico serial flexible</h3>
+<p data-i18n="products.tvfix.text">Terminal avanzado con soporte VT420/xterm, telemetría TX/RX, búsqueda, macros, comandos personalizados, recovery y conectividad Windows/Android.</p>
+<div class="chips">
+<span class="chip">UART / COM</span>
+<span class="chip">USB OTG</span>
+<span class="chip">Bluetooth</span>
+<span class="chip">VT420</span>
+<span class="chip">Macros</span>
+<span class="chip">Recovery</span>
+<span class="chip" data-i18n="chips.custom">Comandos personalizados</span>
+</div>
+</div>
+</article>
+<article class="product reveal" data-delay="80">
+<div class="productMedia">
+<img alt="Interfaz de MstarTool 3" loading="lazy" src="images/mstartool-3.png"/>
+</div>
+<div class="productBody">
+<span class="tag">MSTARTOOL 3</span>
+<h3 data-i18n="products.mstar.title">Procesamiento de firmware MSTAR</h3>
+<p data-i18n="products.mstar.text">Suite especializada para eMMC, particiones, dumps, EXT4, mmc dd, detección de unidades, logo, panel/mirror y archivos de control remoto.</p>
+<div class="chips">
+<span class="chip">eMMC</span>
+<span class="chip">mmc dd</span>
+<span class="chip">EXT4</span>
+<span class="chip" data-i18n="chips.partitions">Particiones</span>
+<span class="chip">Logo</span>
+<span class="chip" data-i18n="chips.panelMirror">Panel / Mirror</span>
+<span class="chip" data-i18n="chips.remote">Control remoto</span>
+</div>
+</div>
+</article>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      VIDEOS
 ========================================================= -->
-
 <section class="section" id="videos">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         02 ·
         <span data-i18n="nav.videos">Vídeos</span>
-      </div>
-
-      <h2 data-i18n="videos.title">
-        Demostraciones reales
-      </h2>
-
-      <p data-i18n="videos.lead">
-        Mira las herramientas funcionando y observa los flujos reales
-        de conexión, eMMC, firmware y trabajo desde Android.
-      </p>
-
-    </div>
-
-    <div class="videos">
-
-      <a
-        class="videoCard featured reveal"
-        href="https://youtu.be/HCAZdWivNPY"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Abrir vídeo TVFix Pro + MstarTool eMMC"
-      >
-
-        <div class="videoThumb">
-
-          <img
-            class="ytThumb"
-            src="https://i.ytimg.com/vi/HCAZdWivNPY/maxresdefault.jpg"
-            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/HCAZdWivNPY/hqdefault.jpg'"
-            alt="TVFix Pro + MstarTool eMMC y procesamiento"
-            loading="lazy"
-          >
-
-        </div>
-
-        <span
-          class="play"
-          aria-hidden="true"
-        >▶</span>
-
-        <div class="videoInfo">
-
-          <div
-            class="videoType"
-            data-i18n="videos.case.type"
-          >Caso de uso</div>
-
-          <h3 data-i18n="videos.case.t">
-            TVFix Pro + MstarTool · eMMC → USB → BIN
-          </h3>
-
-          <p data-i18n="videos.case.p">
-            Un flujo combinado para volcar la eMMC y procesar
-            el dump con MstarTool.
-          </p>
-
-          <span
-            class="watch"
-            data-i18n="videos.watch"
-          >Ver en YouTube →</span>
-
-        </div>
-
-      </a>
-
-      <a
-        class="videoCard reveal"
-        href="https://youtu.be/qD_iJ_4ARe4"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Abrir vídeo Console TVFix Pro interfaz y conexión"
-      >
-
-        <div class="videoThumb">
-
-          <img
-            class="ytThumb"
-            src="https://i.ytimg.com/vi/qD_iJ_4ARe4/maxresdefault.jpg"
-            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qD_iJ_4ARe4/hqdefault.jpg'"
-            alt="Console TVFix Pro interfaz y conexión"
-            loading="lazy"
-          >
-
-        </div>
-
-        <span class="play" aria-hidden="true">▶</span>
-
-        <div class="videoInfo">
-
-          <div class="videoType">Console TVFix Pro</div>
-
-          <h3 data-i18n="videos.v1.t">
-            Interfaz y conexión con el TV
-          </h3>
-
-          <span
-            class="watch"
-            data-i18n="videos.watch"
-          >Ver en YouTube →</span>
-
-        </div>
-
-      </a>
-
-      <a
-        class="videoCard reveal"
-        href="https://youtu.be/qqNjU6usdbY"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Abrir vídeo MstarTool explicación completa"
-      >
-
-        <div class="videoThumb">
-
-          <img
-            class="ytThumb"
-            src="https://i.ytimg.com/vi/qqNjU6usdbY/maxresdefault.jpg"
-            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qqNjU6usdbY/hqdefault.jpg'"
-            alt="MstarTool explicación completa"
-            loading="lazy"
-          >
-
-        </div>
-
-        <span class="play" aria-hidden="true">▶</span>
-
-        <div class="videoInfo">
-
-          <div class="videoType">MstarTool 3</div>
-
-          <h3 data-i18n="videos.v2.t">
-            Explicación completa
-          </h3>
-
-          <span
-            class="watch"
-            data-i18n="videos.watch"
-          >Ver en YouTube →</span>
-
-        </div>
-
-      </a>
-
-      <a
-        class="videoCard reveal"
-        href="https://youtu.be/5CJ1AxNk_Qs"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Abrir vídeo Console TVFix Pro TV y Android"
-      >
-
-        <div class="videoThumb">
-
-          <img
-            class="ytThumb"
-            src="https://i.ytimg.com/vi/5CJ1AxNk_Qs/maxresdefault.jpg"
-            onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5CJ1AxNk_Qs/hqdefault.jpg'"
-            alt="Console TVFix Pro en TV y Android"
-            loading="lazy"
-          >
-
-        </div>
-
-        <span class="play" aria-hidden="true">▶</span>
-
-        <div class="videoInfo">
-
-          <div class="videoType">Console TVFix Pro</div>
-
-          <h3 data-i18n="videos.v3.t">
-            TV + demostración en Android
-          </h3>
-
-          <span
-            class="watch"
-            data-i18n="videos.watch"
-          >Ver en YouTube →</span>
-
-        </div>
-
-      </a>
-
-    </div>
-
-  </div>
-
+</div>
+<h2 data-i18n="videos.title">Demostraciones reales</h2>
+<p data-i18n="videos.lead">Mira las herramientas funcionando y observa los flujos reales de conexión, eMMC, firmware y trabajo desde Android.</p>
+</div>
+<div class="videos">
+<a aria-label="Abrir vídeo TVFix Pro + MstarTool eMMC" class="videoCard featured reveal" href="https://youtu.be/HCAZdWivNPY" rel="noopener noreferrer" target="_blank">
+<div class="videoThumb">
+<img alt="TVFix Pro + MstarTool eMMC y procesamiento" class="ytThumb" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/HCAZdWivNPY/hqdefault.jpg'" src="https://i.ytimg.com/vi/HCAZdWivNPY/maxresdefault.jpg"/>
+</div>
+<span aria-hidden="true" class="play">▶</span>
+<div class="videoInfo">
+<div class="videoType" data-i18n="videos.case.type">Caso de uso</div>
+<h3 data-i18n="videos.case.t">TVFix Pro + MstarTool · eMMC → USB → BIN</h3>
+<p data-i18n="videos.case.p">Un flujo combinado para volcar la eMMC y procesar el dump con MstarTool.</p>
+<span class="watch" data-i18n="videos.watch">Ver en YouTube →</span>
+</div>
+</a>
+<a aria-label="Abrir vídeo Console TVFix Pro interfaz y conexión" class="videoCard reveal" href="https://youtu.be/qD_iJ_4ARe4" rel="noopener noreferrer" target="_blank">
+<div class="videoThumb">
+<img alt="Console TVFix Pro interfaz y conexión" class="ytThumb" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qD_iJ_4ARe4/hqdefault.jpg'" src="https://i.ytimg.com/vi/qD_iJ_4ARe4/maxresdefault.jpg"/>
+</div>
+<span aria-hidden="true" class="play">▶</span>
+<div class="videoInfo">
+<div class="videoType">Console TVFix Pro</div>
+<h3 data-i18n="videos.v1.t">Interfaz y conexión con el TV</h3>
+<span class="watch" data-i18n="videos.watch">Ver en YouTube →</span>
+</div>
+</a>
+<a aria-label="Abrir vídeo MstarTool explicación completa" class="videoCard reveal" href="https://youtu.be/qqNjU6usdbY" rel="noopener noreferrer" target="_blank">
+<div class="videoThumb">
+<img alt="MstarTool explicación completa" class="ytThumb" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qqNjU6usdbY/hqdefault.jpg'" src="https://i.ytimg.com/vi/qqNjU6usdbY/maxresdefault.jpg"/>
+</div>
+<span aria-hidden="true" class="play">▶</span>
+<div class="videoInfo">
+<div class="videoType">MstarTool 3</div>
+<h3 data-i18n="videos.v2.t">Explicación completa</h3>
+<span class="watch" data-i18n="videos.watch">Ver en YouTube →</span>
+</div>
+</a>
+<a aria-label="Abrir vídeo Console TVFix Pro TV y Android" class="videoCard reveal" href="https://youtu.be/5CJ1AxNk_Qs" rel="noopener noreferrer" target="_blank">
+<div class="videoThumb">
+<img alt="Console TVFix Pro en TV y Android" class="ytThumb" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5CJ1AxNk_Qs/hqdefault.jpg'" src="https://i.ytimg.com/vi/5CJ1AxNk_Qs/maxresdefault.jpg"/>
+</div>
+<span aria-hidden="true" class="play">▶</span>
+<div class="videoInfo">
+<div class="videoType">Console TVFix Pro</div>
+<h3 data-i18n="videos.v3.t">TV + demostración en Android</h3>
+<span class="watch" data-i18n="videos.watch">Ver en YouTube →</span>
+</div>
+</a>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      FEATURES
 ========================================================= -->
-
 <section class="section alt" id="funciones">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         03 ·
         <span data-i18n="nav.features">Funciones</span>
-      </div>
-
-      <h2 data-i18n="features.title">
-        Pensado para trabajo técnico real
-      </h2>
-
-      <p data-i18n="features.lead">
-        La información está organizada para que un técnico pueda
-        entender rápidamente qué hace cada herramienta, qué puede
-        conectar y qué puede explorar.
-      </p>
-
-    </div>
-
-    <div class="featureGrid">
-
-      <article class="feature big reveal">
-        <div class="ico" aria-hidden="true">⌘</div>
-        <h3 data-i18n="features.f1.t">
-          Terminal VT420 + extensiones xterm
-        </h3>
-        <p data-i18n="features.f1.p">
-          TrueColor de 24 bits, paletas, búsqueda en vivo,
-          scrollback, exportación HTML y soporte para operaciones
-          de terminal avanzadas.
-        </p>
-      </article>
-
-      <article class="feature reveal">
-        <div class="ico" aria-hidden="true">↗</div>
-        <h3 data-i18n="features.f2.t">
-          Comandos y secuencias propias
-        </h3>
-        <p data-i18n="features.f2.p">
-          Crea, guarda y organiza comandos personalizados y macros
-          con escapes como \r, \n y \xHH.
-        </p>
-      </article>
-
-      <article class="feature reveal">
-        <div class="ico" aria-hidden="true">◉</div>
-        <h3 data-i18n="features.f3.t">
-          Telemetría y conexión
-        </h3>
-        <p data-i18n="features.f3.p">
-          Indicadores TX/RX, detección de conexión y desconexión
-          y diferentes formas de comunicación serial.
-        </p>
-      </article>
-
-      <article class="feature reveal">
-        <div class="ico" aria-hidden="true">◆</div>
-        <h3 data-i18n="features.f4.t">
-          eMMC y particiones
-        </h3>
-        <p data-i18n="features.f4.p">
-          Analiza imágenes, extrae y reemplaza particiones y trabaja
-          con estructuras EXT4 dentro de flujos MSTAR.
-        </p>
-      </article>
-
-      <article class="feature reveal">
-        <div class="ico" aria-hidden="true">▣</div>
-        <h3 data-i18n="features.f5.t">
-          Panel, Mirror y Logo
-        </h3>
-        <p data-i18n="features.f5.p">
-          Configuración de panel, parámetros LVDS, modos espejo
-          y gestión de logos de arranque según las capacidades
-          de la plataforma.
-        </p>
-      </article>
-
-      <article class="feature reveal">
-        <div class="ico" aria-hidden="true">↻</div>
-        <h3 data-i18n="features.f6.t">
-          Actualizaciones y rendimiento
-        </h3>
-        <p data-i18n="features.f6.p">
-          TVFix Pro incorpora actualización desde la app cuando hay
-          conexión y perfiles para equilibrar rendimiento y calidad visual.
-        </p>
-      </article>
-
-    </div>
-
-  </div>
-
+</div>
+<h2 data-i18n="features.title">Pensado para trabajo técnico real</h2>
+<p data-i18n="features.lead">La información está organizada para que un técnico pueda entender rápidamente qué hace cada herramienta, qué puede conectar y qué puede explorar.</p>
+</div>
+<div class="featureGrid">
+<article class="feature big reveal">
+<div aria-hidden="true" class="ico">⌘</div>
+<h3 data-i18n="features.f1.t">Terminal VT420 + extensiones xterm</h3>
+<p data-i18n="features.f1.p">TrueColor de 24 bits, paletas, búsqueda en vivo, scrollback, exportación HTML y soporte para operaciones de terminal avanzadas.</p>
+</article>
+<article class="feature reveal">
+<div aria-hidden="true" class="ico">↗</div>
+<h3 data-i18n="features.f2.t">Comandos y secuencias propias</h3>
+<p data-i18n="features.f2.p">Crea, guarda y organiza comandos personalizados y macros con escapes como \r, \n y \xHH.</p>
+</article>
+<article class="feature reveal">
+<div aria-hidden="true" class="ico">◉</div>
+<h3 data-i18n="features.f3.t">Telemetría y conexión</h3>
+<p data-i18n="features.f3.p">Indicadores TX/RX, detección de conexión y desconexión y diferentes formas de comunicación serial.</p>
+</article>
+<article class="feature reveal">
+<div aria-hidden="true" class="ico">◆</div>
+<h3 data-i18n="features.f4.t">eMMC y particiones</h3>
+<p data-i18n="features.f4.p">Analiza imágenes, extrae y reemplaza particiones y trabaja con estructuras EXT4 dentro de flujos MSTAR.</p>
+</article>
+<article class="feature reveal">
+<div aria-hidden="true" class="ico">▣</div>
+<h3 data-i18n="features.f5.t">Panel, Mirror y Logo</h3>
+<p data-i18n="features.f5.p">Configuración de panel, parámetros LVDS, modos espejo y gestión de logos de arranque según las capacidades de la plataforma.</p>
+</article>
+<article class="feature reveal">
+<div aria-hidden="true" class="ico">↻</div>
+<h3 data-i18n="features.f6.t">Actualizaciones y rendimiento</h3>
+<p data-i18n="features.f6.p">TVFix Pro incorpora actualización desde la app cuando hay conexión y perfiles para equilibrar rendimiento y calidad visual.</p>
+</article>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      COMPATIBILITY
 ========================================================= -->
-
 <section class="section" id="compatibilidad">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         04 ·
         <span data-i18n="nav.compat">Compatibilidad</span>
-      </div>
-
-      <h2 data-i18n="compat.title">
-        Compatible, extensible y orientado al trabajo real
-      </h2>
-
-      <p data-i18n="compat.lead">
-        TVFix Pro es un terminal serial extensible pensado para
-        trabajar con una amplia variedad de equipos y protocolos
-        compatibles. Las plataformas mostradas representan las
-        librerías de comandos actualmente recopiladas.
-      </p>
-
-    </div>
-
-    <div class="compat">
-
-      <div class="card reveal">
-
-        <h3 data-i18n="compat.tvfix.t">
-          Console TVFix Pro · librerías de comandos
-        </h3>
-
-        <p data-i18n="compat.tvfix.p">
-          Soporte documentado actualmente para las siguientes familias
-          de chipsets. Las capacidades concretas dependen de los comandos
-          disponibles para cada plataforma.
-        </p>
-
-        <div class="compatGrid">
-
-          <span class="compatChip full">MSTAR</span>
-          <span class="compatChip full">REALTEK</span>
-          <span class="compatChip full">MEDIATEK DTV</span>
-          <span class="compatChip full">MEDIATEK MT58XX</span>
-          <span class="compatChip full">SONY DTV</span>
-          <span class="compatChip full">SONY MT58XX</span>
-          <span class="compatChip full">NUGGUET</span>
-          <span class="compatChip full">PANASONIC</span>
-          <span class="compatChip full">HISILICON</span>
-          <span class="compatChip full">AMLOGIC</span>
-
-          <span
-            class="compatChip partial"
-            data-i18n="compat.partial.novatek"
-          >NOVATEK · parcial</span>
-
-          <span
-            class="compatChip partial"
-            data-i18n="compat.partial.samsung"
-          >SAMSUNG · parcial</span>
-
-        </div>
-
-      </div>
-
-      <div
-        class="card reveal"
-        data-delay="80"
-      >
-
-        <h3 data-i18n="compat.android.t">
-          Android · adaptadores USB-Serial
-        </h3>
-
-        <p data-i18n="compat.android.p">
-          TVFix Pro incorpora soporte para familias de chips habituales
-          en conversores USB-Serial mediante USB OTG.
-        </p>
-
-        <div class="driverList">
-
-          <div class="driver">
-            <b>FTDI</b><br>
+</div>
+<h2 data-i18n="compat.title">Compatible, extensible y orientado al trabajo real</h2>
+<p data-i18n="compat.lead">TVFix Pro es un terminal serial extensible pensado para trabajar con una amplia variedad de equipos y protocolos compatibles. Las plataformas mostradas representan las librerías de comandos actualmente recopiladas.</p>
+</div>
+<div class="compat">
+<div class="card reveal">
+<h3 data-i18n="compat.tvfix.t">Console TVFix Pro · librerías de comandos</h3>
+<p data-i18n="compat.tvfix.p">Soporte documentado actualmente para las siguientes familias de chipsets. Las capacidades concretas dependen de los comandos disponibles para cada plataforma.</p>
+<div class="compatGrid">
+<span class="compatChip full">MSTAR</span>
+<span class="compatChip full">REALTEK</span>
+<span class="compatChip full">MEDIATEK DTV</span>
+<span class="compatChip full">MEDIATEK MT58XX</span>
+<span class="compatChip full">SONY DTV</span>
+<span class="compatChip full">SONY MT58XX</span>
+<span class="compatChip full">NUGGUET</span>
+<span class="compatChip full">PANASONIC</span>
+<span class="compatChip full">HISILICON</span>
+<span class="compatChip full">AMLOGIC</span>
+<span class="compatChip partial" data-i18n="compat.partial.novatek">NOVATEK · parcial</span>
+<span class="compatChip partial" data-i18n="compat.partial.samsung">SAMSUNG · parcial</span>
+</div>
+</div>
+<div class="card reveal" data-delay="80">
+<h3 data-i18n="compat.android.t">Android · adaptadores USB-Serial</h3>
+<p data-i18n="compat.android.p">TVFix Pro incorpora soporte para familias de chips habituales en conversores USB-Serial mediante USB OTG.</p>
+<div class="driverList">
+<div class="driver">
+<b>FTDI</b><br/>
             FT232R · FT232H · FT2232H · FT4232H · FT230X · FT231X
           </div>
-
-          <div class="driver">
-            <b>Prolific</b><br>
+<div class="driver">
+<b>Prolific</b><br/>
             PL2303
           </div>
-
-          <div class="driver">
-            <b>Silicon Labs</b><br>
+<div class="driver">
+<b>Silicon Labs</b><br/>
             CP2102 · CP210*
           </div>
-
-          <div class="driver">
-            <b>WCH</b><br>
+<div class="driver">
+<b>WCH</b><br/>
             CH340 · CH341A · CH9102
           </div>
-
-          <div class="driver">
-            <b>CDC/ACM</b><br>
+<div class="driver">
+<b>CDC/ACM</b><br/>
             Arduino · Digispark · MCP2221
           </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      GALLERY
 ========================================================= -->
-
 <section class="section alt" id="galeria">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         05 ·
         <span data-i18n="nav.gallery">Galería</span>
-      </div>
-
-      <h2 data-i18n="gallery.title">
-        Explora la interfaz antes de instalar
-      </h2>
-
-      <p data-i18n="gallery.lead">
-        Haz clic en cualquier captura para ampliarla.
-      </p>
-
-    </div>
-
-    <!-- TVFIX -->
-
-    <div class="galleryBlock">
-
-      <div class="galleryHead">
-
-        <h3>Console TVFix Pro v3</h3>
-
-        <p data-i18n="gallery.tvfix.desc">
-          Terminal · comandos · opciones · recovery · botones de acceso
-        </p>
-
-      </div>
-
-      <div
-        class="gallery"
-        data-gallery="tvfix"
-      >
-
-        <figure class="shot">
-
-          <img
-            src="images/console-tvfix-pro-3.png"
-            alt="TVFix Pro terminal"
-            data-caption-es="Terminal / sesión UART"
-            data-caption-en="Terminal / UART session"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.tvfix.terminal">
-            Terminal / sesión UART
-          </figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/console-tvfix-pro-3_Settings.png"
-            alt="TVFix Pro Settings"
-            data-caption-es="Opciones / Settings"
-            data-caption-en="Options / Settings"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.tvfix.settings">
-            Opciones / Settings
-          </figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/console-tvfix-pro-3_Command.png"
-            alt="TVFix Pro comandos"
-            data-caption-es="Comandos personalizados"
-            data-caption-en="Custom commands"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.tvfix.commands">
-            Comandos personalizados
-          </figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/console-tvfix-pro-3_Key.png"
-            alt="TVFix Pro botones"
-            data-caption-es="Botones de acceso"
-            data-caption-en="Access buttons"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.tvfix.buttons">
-            Botones de acceso
-          </figcaption>
-
-        </figure>
-
-      </div>
-
-    </div>
-
-    <!-- MSTAR -->
-
-    <div class="galleryBlock">
-
-      <div class="galleryHead">
-
-        <h3>MstarTool 3</h3>
-
-        <p data-i18n="gallery.mstar.desc">
-          Procesamiento EMMC · mmc dd · detección · logo · panel/mirror · remote · settings
-        </p>
-
-      </div>
-
-      <div
-        class="gallery"
-        data-gallery="mstar"
-      >
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3.png"
-            alt="MstarTool 3"
-            data-caption-es="EMMC Processing"
-            data-caption-en="EMMC Processing"
-            loading="lazy"
-          >
-
-          <figcaption>
+</div>
+<h2 data-i18n="gallery.title">Explora la interfaz antes de instalar</h2>
+<p data-i18n="gallery.lead">Haz clic en cualquier captura para ampliarla.</p>
+</div>
+<!-- TVFIX -->
+<div class="galleryBlock">
+<div class="galleryHead">
+<h3>Console TVFix Pro v3</h3>
+<p data-i18n="gallery.tvfix.desc">Terminal · comandos · opciones · recovery · botones de acceso</p>
+</div>
+<div class="gallery" data-gallery="tvfix">
+<figure class="shot">
+<img alt="TVFix Pro terminal" data-caption-en="Terminal / UART session" data-caption-es="Terminal / sesión UART" loading="lazy" src="images/console-tvfix-pro-3.png"/>
+<figcaption data-i18n="gallery.tvfix.terminal">Terminal / sesión UART</figcaption>
+</figure>
+<figure class="shot">
+<img alt="TVFix Pro Settings" data-caption-en="Options / Settings" data-caption-es="Opciones / Settings" loading="lazy" src="images/console-tvfix-pro-3_Settings.png"/>
+<figcaption data-i18n="gallery.tvfix.settings">Opciones / Settings</figcaption>
+</figure>
+<figure class="shot">
+<img alt="TVFix Pro comandos" data-caption-en="Custom commands" data-caption-es="Comandos personalizados" loading="lazy" src="images/console-tvfix-pro-3_Command.png"/>
+<figcaption data-i18n="gallery.tvfix.commands">Comandos personalizados</figcaption>
+</figure>
+<figure class="shot">
+<img alt="TVFix Pro botones" data-caption-en="Access buttons" data-caption-es="Botones de acceso" loading="lazy" src="images/console-tvfix-pro-3_Key.png"/>
+<figcaption data-i18n="gallery.tvfix.buttons">Botones de acceso</figcaption>
+</figure>
+</div>
+</div>
+<!-- MSTAR -->
+<div class="galleryBlock">
+<div class="galleryHead">
+<h3>MstarTool 3</h3>
+<p data-i18n="gallery.mstar.desc">Procesamiento EMMC · mmc dd · detección · logo · panel/mirror · remote · settings</p>
+</div>
+<div class="gallery" data-gallery="mstar">
+<figure class="shot">
+<img alt="MstarTool 3" data-caption-en="EMMC Processing" data-caption-es="EMMC Processing" loading="lazy" src="images/mstartool-3.png"/>
+<figcaption>
             EMMC Processing
           </figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3_mmcdd.png"
-            alt="MstarTool mmc dd"
-            data-caption-es="mmc dd"
-            data-caption-en="mmc dd"
-            loading="lazy"
-          >
-
-          <figcaption>mmc dd</figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3_Drive.png"
-            alt="MstarTool Drive"
-            data-caption-es="Detección de unidad"
-            data-caption-en="Drive detection"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.mstar.drive">
-            Detección de unidad
-          </figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3_Logo.png"
-            alt="MstarTool Logo"
-            data-caption-es="Logo"
-            data-caption-en="Logo"
-            loading="lazy"
-          >
-
-          <figcaption>Logo</figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3_Panel.png"
-            alt="MstarTool Panel"
-            data-caption-es="Panel / Mirror"
-            data-caption-en="Panel / Mirror"
-            loading="lazy"
-          >
-
-          <figcaption>Panel / Mirror</figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3_Remote.png"
-            alt="MstarTool Remote"
-            data-caption-es="Control remoto"
-            data-caption-en="Remote control"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.mstar.remote">
-            Control remoto
-          </figcaption>
-
-        </figure>
-
-        <figure class="shot">
-
-          <img
-            src="images/mstartool-3_Settings.png"
-            alt="MstarTool Settings"
-            data-caption-es="Configuración"
-            data-caption-en="Settings"
-            loading="lazy"
-          >
-
-          <figcaption data-i18n="gallery.mstar.settings">
-            Configuración
-          </figcaption>
-
-        </figure>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</figure>
+<figure class="shot">
+<img alt="MstarTool mmc dd" data-caption-en="mmc dd" data-caption-es="mmc dd" loading="lazy" src="images/mstartool-3_mmcdd.png"/>
+<figcaption>mmc dd</figcaption>
+</figure>
+<figure class="shot">
+<img alt="MstarTool Drive" data-caption-en="Drive detection" data-caption-es="Detección de unidad" loading="lazy" src="images/mstartool-3_Drive.png"/>
+<figcaption data-i18n="gallery.mstar.drive">Detección de unidad</figcaption>
+</figure>
+<figure class="shot">
+<img alt="MstarTool Logo" data-caption-en="Logo" data-caption-es="Logo" loading="lazy" src="images/mstartool-3_Logo.png"/>
+<figcaption>Logo</figcaption>
+</figure>
+<figure class="shot">
+<img alt="MstarTool Panel" data-caption-en="Panel / Mirror" data-caption-es="Panel / Mirror" loading="lazy" src="images/mstartool-3_Panel.png"/>
+<figcaption>Panel / Mirror</figcaption>
+</figure>
+<figure class="shot">
+<img alt="MstarTool Remote" data-caption-en="Remote control" data-caption-es="Control remoto" loading="lazy" src="images/mstartool-3_Remote.png"/>
+<figcaption data-i18n="gallery.mstar.remote">Control remoto</figcaption>
+</figure>
+<figure class="shot">
+<img alt="MstarTool Settings" data-caption-en="Settings" data-caption-es="Configuración" loading="lazy" src="images/mstartool-3_Settings.png"/>
+<figcaption data-i18n="gallery.mstar.settings">Configuración</figcaption>
+</figure>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      WORKFLOW
 ========================================================= -->
-
 <section class="section" id="flujo">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow" data-i18n="workflow.eyebrow">
-        06 · Flujo de trabajo
-      </div>
-
-      <h2 data-i18n="workflow.title">
-        Cómo se integra en tu flujo de trabajo
-      </h2>
-
-      <p data-i18n="workflow.lead">
-        Dos herramientas que pueden utilizarse por separado o combinadas
-        según el trabajo que estés realizando.
-      </p>
-
-    </div>
-
-    <div class="timeline">
-
-      <div class="tl-line"></div>
-
-      <div class="tl-step reveal">
-
-        <div class="tl-dot">01</div>
-
-        <h3 data-i18n="workflow.s1.t">
-          Conecta
-        </h3>
-
-        <p data-i18n="workflow.s1.p">
-          UART, Bluetooth o USB OTG según el equipo y el entorno.
-        </p>
-
-      </div>
-
-      <div
-        class="tl-step reveal"
-        data-delay="80"
-      >
-
-        <div class="tl-dot">02</div>
-
-        <h3 data-i18n="workflow.s2.t">
-          Diagnostica
-        </h3>
-
-        <p data-i18n="workflow.s2.p">
-          Terminal, logs, comandos y rutinas personalizadas.
-        </p>
-
-      </div>
-
-      <div
-        class="tl-step reveal"
-        data-delay="160"
-      >
-
-        <div class="tl-dot">03</div>
-
-        <h3 data-i18n="workflow.s3.t">
-          Procesa
-        </h3>
-
-        <p data-i18n="workflow.s3.p">
-          eMMC, particiones e imágenes desde MstarTool.
-        </p>
-
-      </div>
-
-      <div
-        class="tl-step reveal"
-        data-delay="240"
-      >
-
-        <div class="tl-dot">04</div>
-
-        <h3 data-i18n="workflow.s4.t">
-          Recupera
-        </h3>
-
-        <p data-i18n="workflow.s4.p">
-          Aplica las herramientas de diagnóstico, recovery y edición
-          disponibles para la plataforma.
-        </p>
-
-      </div>
-
-    </div>
-
-    <div class="note reveal">
-
-      <strong data-i18n="workflow.note.t">
-        Idiomas:
-      </strong>
-
-      <span data-i18n="workflow.note.p">
-        ambas herramientas disponen de interfaz en español e inglés
-        para que cada cliente utilice el entorno que prefiera.
-      </span>
-
-    </div>
-
-  </div>
-
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow" data-i18n="workflow.eyebrow">06 · Flujo de trabajo</div>
+<h2 data-i18n="workflow.title">Cómo se integra en tu flujo de trabajo</h2>
+<p data-i18n="workflow.lead">Dos herramientas que pueden utilizarse por separado o combinadas según el trabajo que estés realizando.</p>
+</div>
+<div class="timeline">
+<div class="tl-line"></div>
+<div class="tl-step reveal">
+<div class="tl-dot">01</div>
+<h3 data-i18n="workflow.s1.t">Conecta</h3>
+<p data-i18n="workflow.s1.p">UART, Bluetooth o USB OTG según el equipo y el entorno.</p>
+</div>
+<div class="tl-step reveal" data-delay="80">
+<div class="tl-dot">02</div>
+<h3 data-i18n="workflow.s2.t">Diagnostica</h3>
+<p data-i18n="workflow.s2.p">Terminal, logs, comandos y rutinas personalizadas.</p>
+</div>
+<div class="tl-step reveal" data-delay="160">
+<div class="tl-dot">03</div>
+<h3 data-i18n="workflow.s3.t">Procesa</h3>
+<p data-i18n="workflow.s3.p">eMMC, particiones e imágenes desde MstarTool.</p>
+</div>
+<div class="tl-step reveal" data-delay="240">
+<div class="tl-dot">04</div>
+<h3 data-i18n="workflow.s4.t">Recupera</h3>
+<p data-i18n="workflow.s4.p">Aplica las herramientas de diagnóstico, recovery y edición disponibles para la plataforma.</p>
+</div>
+</div>
+<div class="note reveal">
+<strong data-i18n="workflow.note.t">Idiomas:</strong>
+<span data-i18n="workflow.note.p">ambas herramientas disponen de interfaz en español e inglés para que cada cliente utilice el entorno que prefiera.</span>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      DOWNLOADS
 ========================================================= -->
-
 <section class="section alt" id="descargas">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         07 ·
         <span data-i18n="nav.downloads">Releases</span>
-      </div>
-
-      <h2 data-i18n="downloads.title">
-        Versiones oficiales y documentación
-      </h2>
-
-      <p data-i18n="downloads.lead">
-        Las versiones publicadas y la documentación técnica se mantienen
-        en los repositorios oficiales de GitHub.
-      </p>
-
-    </div>
-
-    <div class="downloads">
-
-      <div class="download reveal">
-
-        <div>
-          <h3>Console TVFix Pro v3</h3>
-          <p>Windows 10/11 x64 · Android 9+</p>
-        </div>
-
-        <a
-          class="btn primary smallbtn"
-          href="https://github.com/YoelCode-ui/Console-TVFix-Pro-v3/releases/latest"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-i18n="downloads.open"
-        >Abrir Releases</a>
-
-      </div>
-
-      <div
-        class="download reveal"
-        data-delay="70"
-      >
-
-        <div>
-          <h3>MstarTool 3</h3>
-          <p>Windows 10/11 x64 · MSTAR</p>
-        </div>
-
-        <a
-          class="btn primary smallbtn"
-          href="https://github.com/YoelCode-ui/MstarTool/releases/latest"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-i18n="downloads.open"
-        >Abrir Releases</a>
-
-      </div>
-
-      <div class="download reveal">
-
-        <div>
-          <h3>TVFix Pro · documentación</h3>
-          <p data-i18n="downloads.tvdoc">
-            README, requisitos, compatibilidad y guía rápida
-          </p>
-        </div>
-
-        <a
-          class="btn ghost smallbtn"
-          href="https://github.com/YoelCode-ui/Console-TVFix-Pro-v3"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub</a>
-
-      </div>
-
-      <div
-        class="download reveal"
-        data-delay="70"
-      >
-
-        <div>
-          <h3>MstarTool · documentación</h3>
-          <p data-i18n="downloads.mdoc">
-            README, instalación, funciones y flujo de trabajo
-          </p>
-        </div>
-
-        <a
-          class="btn ghost smallbtn"
-          href="https://github.com/YoelCode-ui/MstarTool"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub</a>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+<h2 data-i18n="downloads.title">Versiones oficiales y documentación</h2>
+<p data-i18n="downloads.lead">Las versiones publicadas y la documentación técnica se mantienen en los repositorios oficiales de GitHub.</p>
+</div>
+<div class="downloads">
+<div class="download reveal">
+<div>
+<h3>Console TVFix Pro v3</h3>
+<p>Windows 10/11 x64 · Android 9+</p>
+</div>
+<a class="btn primary smallbtn" data-i18n="downloads.open" href="https://github.com/YoelCode-ui/Console-TVFix-Pro-v3/releases/latest" rel="noopener noreferrer" target="_blank">Abrir Releases</a>
+</div>
+<div class="download reveal" data-delay="70">
+<div>
+<h3>MstarTool 3</h3>
+<p>Windows 10/11 x64 · MSTAR</p>
+</div>
+<a class="btn primary smallbtn" data-i18n="downloads.open" href="https://github.com/YoelCode-ui/MstarTool/releases/latest" rel="noopener noreferrer" target="_blank">Abrir Releases</a>
+</div>
+<div class="download reveal">
+<div>
+<h3>TVFix Pro · documentación</h3>
+<p data-i18n="downloads.tvdoc">README, requisitos, compatibilidad y guía rápida</p>
+</div>
+<a class="btn ghost smallbtn" href="https://github.com/YoelCode-ui/Console-TVFix-Pro-v3" rel="noopener noreferrer" target="_blank">GitHub</a>
+</div>
+<div class="download reveal" data-delay="70">
+<div>
+<h3>MstarTool · documentación</h3>
+<p data-i18n="downloads.mdoc">README, instalación, funciones y flujo de trabajo</p>
+</div>
+<a class="btn ghost smallbtn" href="https://github.com/YoelCode-ui/MstarTool" rel="noopener noreferrer" target="_blank">GitHub</a>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      FAQ
 ========================================================= -->
-
 <section class="section" id="faq">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">08 · FAQ</div>
-
-      <h2 data-i18n="faq.title">
-        Preguntas frecuentes
-      </h2>
-
-      <p data-i18n="faq.lead">
-        Respuestas breves a las dudas que más probablemente tendrá
-        un técnico antes de probar las herramientas.
-      </p>
-
-    </div>
-
-    <div class="faq">
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a1"
-          type="button"
-        >
-
-          <span data-i18n="faq.q1">
-            ¿TVFix Pro está limitado a los chipsets que aparecen en la lista?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a1"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a1">
-            No necesariamente. Esa lista representa las librerías
-            de comandos actualmente recopiladas. TVFix Pro es un
-            terminal serial extensible y permite crear comandos y
-            secuencias propias para otros equipos y protocolos compatibles.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a2"
-          type="button"
-        >
-
-          <span data-i18n="faq.q2">
-            ¿Qué sistemas operativos soporta TVFix Pro?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a2"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a2">
-            Windows 10/11 x64 y Android 9 o superior. En Android
-            se utilizan conexiones USB OTG y Bluetooth según
-            el flujo de trabajo.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a3"
-          type="button"
-        >
-
-          <span data-i18n="faq.q3">
-            ¿MstarTool trabaja con cualquier firmware?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a3"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a3">
-            MstarTool está especializado en plataformas MSTAR.
-            La compatibilidad concreta depende del formato,
-            estructura y herramientas disponibles para el dump
-            o imagen que estés procesando.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a4"
-          type="button"
-        >
-
-          <span data-i18n="faq.q4">
-            ¿Puedo usar TVFix Pro desde Android?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a4"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a4">
-            Sí. La versión Android permite utilizar USB OTG
-            y Bluetooth según la conexión elegida, y la documentación
-            incluye familias de adaptadores USB-Serial compatibles.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a5"
-          type="button"
-        >
-
-          <span data-i18n="faq.q5">
-            ¿Las dos herramientas tienen español e inglés?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a5"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a5">
-            Sí. Ambas aplicaciones disponen de interfaz
-            en español e inglés.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a6"
-          type="button"
-        >
-
-          <span data-i18n="faq.q6">
-            ¿Dónde están las últimas versiones?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a6"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a6">
-            En las secciones Releases de los repositorios oficiales
-            de GitHub. Los botones de descarga de esta página llevan
-            directamente a esas publicaciones.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a7"
-          type="button"
-        >
-
-          <span data-i18n="faq.q7">
-            ¿Qué adaptadores puedo usar con TVFix Pro?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a7"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a7">
-            En Windows puedes utilizar cualquier adaptador serial
-            compatible cuyo driver esté correctamente instalado.
-            En Android existe soporte documentado para FTDI,
-            Prolific, Silicon Labs, WCH y CDC/ACM.
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="faqItem reveal">
-
-        <button
-          class="faqQ"
-          aria-expanded="false"
-          aria-controls="faq-a8"
-          type="button"
-        >
-
-          <span data-i18n="faq.q8">
-            ¿Cómo se activa una licencia?
-          </span>
-
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6"/>
-          </svg>
-
-        </button>
-
-        <div
-          class="faqA"
-          id="faq-a8"
-          aria-hidden="true"
-        >
-
-          <div data-i18n="faq.a8">
-            Consulta la sección de Licenciamiento de esta página
-            para conocer el proceso de activación del software.
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">08 · FAQ</div>
+<h2 data-i18n="faq.title">Preguntas frecuentes</h2>
+<p data-i18n="faq.lead">Respuestas breves a las dudas que más probablemente tendrá un técnico antes de probar las herramientas.</p>
+</div>
+<div class="faq">
+<div class="faqItem reveal">
+<button aria-controls="faq-a1" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q1">¿TVFix Pro está limitado a los chipsets que aparecen en la lista?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a1">
+<div data-i18n="faq.a1">No necesariamente. Esa lista representa las librerías de comandos actualmente recopiladas. TVFix Pro es un terminal serial extensible y permite crear comandos y secuencias propias para otros equipos y protocolos compatibles.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a2" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q2">¿Qué sistemas operativos soporta TVFix Pro?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a2">
+<div data-i18n="faq.a2">Windows 10/11 x64 y Android 9 o superior. En Android se utilizan conexiones USB OTG y Bluetooth según el flujo de trabajo.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a3" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q3">¿MstarTool trabaja con cualquier firmware?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a3">
+<div data-i18n="faq.a3">MstarTool está especializado en plataformas MSTAR. La compatibilidad concreta depende del formato, estructura y herramientas disponibles para el dump o imagen que estés procesando.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a4" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q4">¿Puedo usar TVFix Pro desde Android?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a4">
+<div data-i18n="faq.a4">Sí. La versión Android permite utilizar USB OTG y Bluetooth según la conexión elegida, y la documentación incluye familias de adaptadores USB-Serial compatibles.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a5" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q5">¿Las dos herramientas tienen español e inglés?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a5">
+<div data-i18n="faq.a5">Sí. Ambas aplicaciones disponen de interfaz en español e inglés.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a6" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q6">¿Dónde están las últimas versiones?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a6">
+<div data-i18n="faq.a6">En las secciones Releases de los repositorios oficiales de GitHub. Los botones de descarga de esta página llevan directamente a esas publicaciones.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a7" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q7">¿Qué adaptadores puedo usar con TVFix Pro?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a7">
+<div data-i18n="faq.a7">En Windows puedes utilizar cualquier adaptador serial compatible cuyo driver esté correctamente instalado. En Android existe soporte documentado para FTDI, Prolific, Silicon Labs, WCH y CDC/ACM.</div>
+</div>
+</div>
+<div class="faqItem reveal">
+<button aria-controls="faq-a8" aria-expanded="false" class="faqQ" type="button">
+<span data-i18n="faq.q8">¿Cómo se activa una licencia?</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+<div aria-hidden="true" class="faqA" id="faq-a8">
+<div data-i18n="faq.a8">Consulta la sección de Licenciamiento de esta página para conocer el proceso de activación del software.</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      LICENSING
 ========================================================= -->
-
 <section class="section alt" id="licencia">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         09 ·
-        <span data-i18n="license.label">
-          Licenciamiento
-        </span>
-      </div>
-
-      <h2 data-i18n="license.title">
-        Activación y licenciamiento
-      </h2>
-
-      <p data-i18n="license.lead">
-        La activación del software se gestiona fuera de este sitio
-        de GitHub Pages. Consulta la documentación del producto
-        para conocer el proceso y los términos de uso.
-      </p>
-
-    </div>
-
-    <div class="timeline licenseTimeline">
-
-      <div class="tl-line"></div>
-
-      <div class="tl-step reveal">
-
-        <div class="tl-dot">01</div>
-
-        <h3 data-i18n="license.s1.t">
-          Genera la solicitud
-        </h3>
-
-        <p data-i18n="license.s1.p">
-          La app genera una solicitud vinculada al dispositivo.
-        </p>
-
-      </div>
-
-      <div
-        class="tl-step reveal"
-        data-delay="80"
-      >
-
-        <div class="tl-dot">02</div>
-
-        <h3 data-i18n="license.s2.t">
-          Envía la solicitud
-        </h3>
-
-        <p data-i18n="license.s2.p">
-          El cliente comparte el archivo por los canales oficiales.
-        </p>
-
-      </div>
-
-      <div
-        class="tl-step reveal"
-        data-delay="160"
-      >
-
-        <div class="tl-dot">03</div>
-
-        <h3 data-i18n="license.s3.t">
-          Recibe la licencia
-        </h3>
-
-        <p data-i18n="license.s3.p">
-          Se devuelve una licencia firmada digitalmente.
-        </p>
-
-      </div>
-
-      <div
-        class="tl-step reveal"
-        data-delay="240"
-      >
-
-        <div class="tl-dot">04</div>
-
-        <h3 data-i18n="license.s4.t">
-          Trabaja offline
-        </h3>
-
-        <p data-i18n="license.s4.p">
-          Validación sin conexión permanente requerida.
-        </p>
-
-      </div>
-
-    </div>
-
-    <div class="note reveal">
-
-      <strong data-i18n="license.note.t">
-        Importante:
-      </strong>
-
-      <span data-i18n="license.note.p">
-        la información técnica detallada sobre el sistema de
-        licenciamiento se encuentra en la documentación de los
-        repositorios oficiales de GitHub.
-      </span>
-
-    </div>
-
-  </div>
-
+        <span data-i18n="license.label">Licenciamiento</span>
+</div>
+<h2 data-i18n="license.title">Activación y licenciamiento</h2>
+<p data-i18n="license.lead">La activación del software se gestiona fuera de este sitio de GitHub Pages. Consulta la documentación del producto para conocer el proceso y los términos de uso.</p>
+</div>
+<div class="timeline licenseTimeline">
+<div class="tl-line"></div>
+<div class="tl-step reveal">
+<div class="tl-dot">01</div>
+<h3 data-i18n="license.s1.t">Genera la solicitud</h3>
+<p data-i18n="license.s1.p">La app genera una solicitud vinculada al dispositivo.</p>
+</div>
+<div class="tl-step reveal" data-delay="80">
+<div class="tl-dot">02</div>
+<h3 data-i18n="license.s2.t">Envía la solicitud</h3>
+<p data-i18n="license.s2.p">El cliente comparte el archivo por los canales oficiales.</p>
+</div>
+<div class="tl-step reveal" data-delay="160">
+<div class="tl-dot">03</div>
+<h3 data-i18n="license.s3.t">Recibe la licencia</h3>
+<p data-i18n="license.s3.p">Se devuelve una licencia firmada digitalmente.</p>
+</div>
+<div class="tl-step reveal" data-delay="240">
+<div class="tl-dot">04</div>
+<h3 data-i18n="license.s4.t">Trabaja offline</h3>
+<p data-i18n="license.s4.p">Validación sin conexión permanente requerida.</p>
+</div>
+</div>
+<div class="note reveal">
+<strong data-i18n="license.note.t">Importante:</strong>
+<span data-i18n="license.note.p">la información técnica detallada sobre el sistema de licenciamiento se encuentra en la documentación de los repositorios oficiales de GitHub.</span>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      TESTIMONIALS
 ========================================================= -->
-
 <section class="section" id="testimonios">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
-        <span data-i18n="testimonials.label">
-          Testimonios
-        </span>
-      </div>
-
-      <h2 data-i18n="testimonials.title">
-        Experiencias de usuarios
-      </h2>
-
-      <p data-i18n="testimonials.lead">
-        Próximamente. Estamos recopilando experiencias reales
-        de técnicos que utilizan YoelCode en su día a día.
-      </p>
-
-    </div>
-
-    <div class="testimonials-box reveal">
-
-      <div class="btn-row">
-
-        <a
-          class="btn primary"
-          href="https://api.whatsapp.com/send?phone=5356113984"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-i18n="testimonials.cta.wa"
-        >Compartir mi experiencia</a>
-
-        <a
-          class="btn ghost"
-          href="https://t.me/Yoel_R_H"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-i18n="testimonials.cta.tg"
-        >Enviar por Telegram</a>
-
-      </div>
-
-    </div>
-
-  </div>
-
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
+<span data-i18n="testimonials.label">Testimonios</span>
+</div>
+<h2 data-i18n="testimonials.title">Experiencias de usuarios</h2>
+<p data-i18n="testimonials.lead">¿Has utilizado alguna herramienta YoelCode? Comparte tu experiencia por WhatsApp o Telegram. Publicaremos únicamente comentarios reales con la autorización de sus autores.</p>
+</div>
+<div class="testimonials-box reveal">
+<div class="btn-row">
+<a class="btn primary" data-i18n="testimonials.cta.wa" href="https://api.whatsapp.com/send?phone=5356113984" rel="noopener noreferrer" target="_blank">Compartir mi experiencia</a>
+<a class="btn ghost" data-i18n="testimonials.cta.tg" href="https://t.me/Yoel_R_H" rel="noopener noreferrer" target="_blank">Enviar por Telegram</a>
+</div>
+</div>
+</div>
 </section>
-
 <!-- =========================================================
      CONTACT
 ========================================================= -->
-
 <section class="section alt" id="contacto">
-
-  <div class="container">
-
-    <div class="head reveal">
-
-      <div class="eyebrow">
+<div class="container">
+<div class="head reveal">
+<div class="eyebrow">
         10 ·
-        <span data-i18n="nav.contact">
-          Contacto
-        </span>
-      </div>
-
-      <h2 data-i18n="contact.title">
-        Canales oficiales de YoelCode
-      </h2>
-
-      <p data-i18n="contact.lead">
-        Para soporte técnico, dudas sobre los productos,
-        actualizaciones y comunidad, utiliza los canales
-        oficiales del proyecto.
-      </p>
-
-    </div>
-
-    <div class="feedback-box reveal">
-
-      <b data-i18n="contact.feedback.t">
-        💬 ¿Ya usas las herramientas en tu taller?
-      </b>
-
-      <span data-i18n="contact.feedback.p">
-        El proyecto es reciente y aún no tenemos reseñas públicas.
-        Si ya probaste Console TVFix Pro o MstarTool,
-        <strong>escríbeme por WhatsApp o Telegram</strong>
-        y cuéntame tu experiencia. ¡Me encantaría leer tu feedback
-        y, con tu permiso, añadirlo a esta web!
-      </span>
-
-    </div>
-
-    <div class="contactGrid">
-
-      <a
-        class="contactCard reveal"
-        href="https://api.whatsapp.com/send?phone=5356113984"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div class="cico" aria-hidden="true">WA</div>
-        <b>WhatsApp</b>
-        <small>+53 56 113 984</small>
-      </a>
-
-      <a
-        class="contactCard reveal"
-        data-delay="60"
-        href="https://t.me/ModsSmartTV"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div class="cico" aria-hidden="true">TG</div>
-        <b>Telegram</b>
-        <small>Smart TV Mods Community</small>
-      </a>
-
-      <a
-        class="contactCard reveal"
-        data-delay="120"
-        href="https://www.youtube.com/@yoelcode"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div class="cico" aria-hidden="true">YT</div>
-        <b>YouTube</b>
-        <small>@yoelcode · tutoriales y demos</small>
-      </a>
-
-      <a
-        class="contactCard reveal"
-        data-delay="180"
-        href="https://github.com/YoelCode-ui"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div class="cico" aria-hidden="true">GH</div>
-        <b>GitHub</b>
-        <small>Repositorios y releases</small>
-      </a>
-
-    </div>
-
-    <div class="compliance reveal">
-
-      <b data-i18n="contact.compliance.t">
-        Uso del sitio:
-      </b>
-
-      <span data-i18n="contact.compliance.p">
-        esta página funciona como hub estático de proyecto,
-        documentación, demostraciones y enlaces a recursos
-        relacionados. No procesa pagos, no recopila formularios
-        de clientes y no maneja datos confidenciales.
-      </span>
-
-    </div>
-
-  </div>
-
+        <span data-i18n="nav.contact">Contacto</span>
+</div>
+<h2 data-i18n="contact.title">Canales oficiales de YoelCode</h2>
+<p data-i18n="contact.lead">Para soporte técnico, dudas sobre los productos, actualizaciones y comunidad, utiliza los canales oficiales del proyecto.</p>
+</div>
+<div class="feedback-box reveal">
+<b data-i18n="contact.feedback.t">💬 ¿Ya usas las herramientas en tu taller?</b>
+<span data-i18n="contact.feedback.p">Las opiniones de quienes utilizan estas herramientas ayudan a mejorar el proyecto. Si ya probaste Console TVFix Pro o MstarTool, <strong>escríbeme por WhatsApp o Telegram</strong> y cuéntame tu experiencia. Con tu autorización, podré compartir tu comentario en esta sección.</span>
+</div>
+<div class="contactGrid">
+<a class="contactCard reveal" href="https://api.whatsapp.com/send?phone=5356113984" rel="noopener noreferrer" target="_blank">
+<div aria-hidden="true" class="cico">WA</div>
+<b>WhatsApp</b>
+<small>+53 56 113 984</small>
+</a>
+<a class="contactCard reveal" data-delay="60" href="https://t.me/ModsSmartTV" rel="noopener noreferrer" target="_blank">
+<div aria-hidden="true" class="cico">TG</div>
+<b>Telegram</b>
+<small>Smart TV Mods Community</small>
+</a>
+<a class="contactCard reveal" data-delay="120" href="https://www.youtube.com/@yoelcode" rel="noopener noreferrer" target="_blank">
+<div aria-hidden="true" class="cico">YT</div>
+<b>YouTube</b>
+<small>@yoelcode · tutoriales y demos</small>
+</a>
+<a class="contactCard reveal" data-delay="180" href="https://github.com/YoelCode-ui" rel="noopener noreferrer" target="_blank">
+<div aria-hidden="true" class="cico">GH</div>
+<b>GitHub</b>
+<small>Repositorios y releases</small>
+</a>
+</div>
+<div class="compliance reveal">
+<b data-i18n="contact.compliance.t">Uso del sitio:</b>
+<span data-i18n="contact.compliance.p">esta página funciona como hub estático de proyecto, documentación, demostraciones y enlaces a recursos relacionados. No procesa pagos, no recopila formularios de clientes y no maneja datos confidenciales.</span>
+</div>
+</div>
 </section>
-
 </main>
-
 <!-- =========================================================
      FOOTER
 ========================================================= -->
-
 <footer class="footer">
-
-  <div class="container">
-
-    <div class="footTop">
-
-      <div class="footBrand">
-
-        <a
-          class="brand"
-          href="#inicio"
-          aria-label="YoelCode"
-        >
-          <img
-            src="logo.svg"
-            alt="YoelCode — Professional Smart TV Tools"
-          >
-        </a>
-
-        <p data-i18n="footer.desc">
-          Hub oficial de proyecto para Console TVFix Pro v3 y
-          MstarTool 3: documentación, demostraciones,
-          compatibilidad y releases.
-        </p>
-
-      </div>
-
-      <div class="footLinks">
-
-        <a
-          href="#productos"
-          data-i18n="nav.products"
-        >Productos</a>
-
-        <a
-          href="#videos"
-          data-i18n="nav.videos"
-        >Vídeos</a>
-
-        <a
-          href="#galeria"
-          data-i18n="nav.gallery"
-        >Galería</a>
-
-        <a
-          href="#descargas"
-          data-i18n="nav.downloads"
-        >Releases</a>
-
-        <a href="#faq">FAQ</a>
-
-        <a
-          href="#licencia"
-          data-i18n="nav.license"
-        >Licencia</a>
-
-        <a
-          href="#contacto"
-          data-i18n="nav.contact"
-        >Contacto</a>
-
-        <a
-          href="https://github.com/YoelCode-ui"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub</a>
-
-        <a
-          href="https://www.youtube.com/@yoelcode"
-          target="_blank"
-          rel="noopener noreferrer"
-        >YouTube</a>
-
-      </div>
-
-    </div>
-
-    <div class="copy">
-
-      <span>
+<div class="container">
+<div class="footTop">
+<div class="footBrand">
+<a aria-label="YoelCode" class="brand" href="#inicio">
+<img alt="YoelCode — Professional Smart TV Tools" src="logo.svg"/>
+</a>
+<p data-i18n="footer.desc">Hub oficial de proyecto para Console TVFix Pro v3 y MstarTool 3: documentación, demostraciones, compatibilidad y releases.</p>
+</div>
+<div class="footLinks">
+<a data-i18n="nav.products" href="#productos">Productos</a>
+<a data-i18n="nav.videos" href="#videos">Vídeos</a>
+<a data-i18n="nav.gallery" href="#galeria">Galería</a>
+<a data-i18n="nav.downloads" href="#descargas">Releases</a>
+<a href="#faq">FAQ</a>
+<a data-i18n="nav.license" href="#licencia">Licenciamiento</a>
+<a data-i18n="nav.contact" href="#contacto">Contacto</a>
+<a href="https://github.com/YoelCode-ui" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a href="https://www.youtube.com/@yoelcode" rel="noopener noreferrer" target="_blank">YouTube</a>
+</div>
+</div>
+<div class="copy">
+<span>
         © 2026 YoelCode ·
-        <span data-i18n="footer.rights">
-          Todos los derechos reservados.
-        </span>
-      </span>
-
-      <span
-        data-i18n="footer.platform"
-      >
-        GitHub Pages · Project Showcase · Documentation
-      </span>
-
-    </div>
-
-  </div>
-
+        <span data-i18n="footer.rights">Todos los derechos reservados.</span>
+</span>
+<span data-i18n="footer.platform">GitHub Pages · Project Showcase · Documentation</span>
+</div>
+</div>
 </footer>
-
 <!-- =========================================================
      LIGHTBOX
 ========================================================= -->
-
-<div
-  class="lightbox"
-  id="lightbox"
-  role="dialog"
-  aria-modal="true"
-  aria-label="Visor de imágenes"
-  aria-describedby="lb-caption"
->
-
-  <button
-    class="lightbox-close"
-    id="lb-close"
-    aria-label="Cerrar"
-    type="button"
-  >✕</button>
-
-  <button
-    class="lightbox-nav lightbox-prev"
-    id="lb-prev"
-    aria-label="Imagen anterior"
-    type="button"
-  >‹</button>
-
-  <button
-    class="lightbox-nav lightbox-next"
-    id="lb-next"
-    aria-label="Imagen siguiente"
-    type="button"
-  >›</button>
-
-  <img
-    class="lightbox-img"
-    id="lb-img"
-    alt=""
-  >
-
-  <div
-    class="lightbox-caption"
-    id="lb-caption"
-  ></div>
-
+<div aria-describedby="lb-caption" aria-label="Visor de imágenes" aria-modal="true" class="lightbox" id="lightbox" role="dialog">
+<button aria-label="Cerrar" class="lightbox-close" id="lb-close" type="button">✕</button>
+<button aria-label="Imagen anterior" class="lightbox-nav lightbox-prev" id="lb-prev" type="button">‹</button>
+<button aria-label="Imagen siguiente" class="lightbox-nav lightbox-next" id="lb-next" type="button">›</button>
+<img alt="" class="lightbox-img" id="lb-img"/>
+<div class="lightbox-caption" id="lb-caption"></div>
 </div>
-
-<button
-  class="toTop"
-  id="toTop"
-  aria-label="Volver arriba"
-  type="button"
->↑</button>
-
+<button aria-label="Volver arriba" class="toTop" id="toTop" type="button">↑</button>
 <script>
 (function(){
 
@@ -4290,7 +2961,7 @@ h1 .grad{
         'Experiencias de usuarios',
 
       'testimonials.lead':
-        'Próximamente. Estamos recopilando experiencias reales de técnicos que utilizan YoelCode en su día a día.',
+        '¿Has utilizado alguna herramienta YoelCode? Comparte tu experiencia por WhatsApp o Telegram. Publicaremos únicamente comentarios reales con la autorización de sus autores.',
 
       'testimonials.cta.wa':
         'Compartir mi experiencia',
@@ -4308,7 +2979,7 @@ h1 .grad{
         '💬 ¿Ya usas las herramientas en tu taller?',
 
       'contact.feedback.p':
-        'El proyecto es reciente y aún no tenemos reseñas públicas. Si ya probaste Console TVFix Pro o MstarTool, <strong>escríbeme por WhatsApp o Telegram</strong> y cuéntame tu experiencia. ¡Me encantaría leer tu feedback y, con tu permiso, añadirlo a esta web!',
+        'Las opiniones de quienes utilizan estas herramientas ayudan a mejorar el proyecto. Si ya probaste Console TVFix Pro o MstarTool, <strong>escríbeme por WhatsApp o Telegram</strong> y cuéntame tu experiencia. Con tu autorización, podré compartir tu comentario en esta sección.',
 
       'contact.compliance.t':
         'Uso del sitio:',
@@ -4706,7 +3377,7 @@ h1 .grad{
         'User experiences',
 
       'testimonials.lead':
-        'Coming soon. We are collecting real experiences from technicians who use YoelCode in their daily work.',
+        'Have you used a YoelCode tool? Share your experience via WhatsApp or Telegram. Only genuine comments shared with their authors’ permission will be published.',
 
       'testimonials.cta.wa':
         'Share my experience',
@@ -4724,7 +3395,7 @@ h1 .grad{
         '💬 Already using the tools in your shop?',
 
       'contact.feedback.p':
-        'The project is recent and we don’t have public reviews yet. If you’ve tried Console TVFix Pro or MstarTool, <strong>send me a message via WhatsApp or Telegram</strong> and tell me about your experience. I’d love to read your feedback and, with your permission, add it to this site!',
+        'Feedback from people who use these tools helps improve the project. If you have tried Console TVFix Pro or MstarTool, <strong>send me a message via WhatsApp or Telegram</strong> and tell me about your experience. With your permission, I may share your comment in this section.',
 
       'contact.compliance.t':
         'Site use:',
@@ -4925,35 +3596,35 @@ h1 .grad{
     setGalleryCaptions();
     setAriaLabels();
 
-    try{
-      localStorage.setItem(
-        'yoel-lang',
-        currentLang
-      );
-    }catch(e){}
   }
 
   /* =========================
      INITIAL LANGUAGE
   ========================= */
 
-  let saved = 'es';
+  const isEnglishRoute = /\/en(?:\/index\.html|\/)?$/i.test(window.location.pathname);
+  const initialLanguage = isEnglishRoute ? 'en' : 'es';
 
-  try{
-    saved =
-      localStorage.getItem('yoel-lang') === 'en'
-        ? 'en'
-        : 'es';
-  }catch(e){}
+  function getLanguageRootPath(){
+    let path = window.location.pathname.replace(/index\.html$/i, '');
+    if(isEnglishRoute){
+      path = path.replace(/en\/?$/i, '');
+    }
+    if(!path){
+      path = '/';
+    }
+    return path.endsWith('/') ? path : path + '/';
+  }
 
-  lang.value = saved;
+  lang.value = initialLanguage;
+  setText(initialLanguage);
 
-  setText(saved);
-
-  lang.addEventListener(
-    'change',
-    e => setText(e.target.value)
-  );
+  lang.addEventListener('change', e => {
+    const targetLanguage = e.target.value === 'en' ? 'en' : 'es';
+    const rootPath = getLanguageRootPath();
+    const targetPath = rootPath + (targetLanguage === 'en' ? 'en/' : '');
+    window.location.assign(targetPath + window.location.hash);
+  });
 
   /* =========================
      HEADER / TOP BUTTON
@@ -5618,6 +4289,5 @@ h1 .grad{
 
 })();
 </script>
-
 </body>
 </html>
